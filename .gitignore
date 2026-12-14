@@ -1,1 +1,64 @@
+# Ignore files by default, but allow Git to look inside directories.
+*
+!*/
+!.gitignore
+
+# Source code, build definitions, and test scripts
+!*.[ch]
+!*.cc
+!*.cpp
+!*.cxx
+!*.hh
+!*.hpp
+!*.hxx
+!*.ipp
+!*.tpp
+!*.py
+!*.sh
+!*.cmake
+!CMakeLists.txt
+!Makefile
+!/run_tests
+
+# Documentation and diagrams
+!*.md
+!*.markdown
+!*.txt
+!*.rst
+!*.adoc
+!*.pdf
+!*.doc
+!*.docx
+!*.ppt
+!*.pptx
+!*.svg
+!*.drawio
+
+# Local course materials
 requirements.md
+/Bookstore-2026-release.pdf
+/上机课软件工程.pdf
+/块状链表(2026).pptx
+
+# Build artifacts and runtime data
+/code
+/key_value_database/main
+*.bin
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+
+# Distributed test data and local judge output
+data/
+testcases/
+test_data/
+test_output/
+
+# Local editor and environment directories
+.idea/
+.vscode/
+.venv/
+__pycache__/
